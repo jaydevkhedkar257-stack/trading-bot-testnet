@@ -1,0 +1,21 @@
+2026-07-02 19:39:07,597 | INFO     | trading_bot | Initialized Binance Futures Testnet client
+2026-07-02 19:39:07,599 | INFO     | trading_bot | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-02 19:39:08,510 | ERROR    | trading_bot | Binance API rejected the order: APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2026-07-02 19:39:08,511 | ERROR    | trading_bot | Binance API rejected the order: APIError(code=-1021): Timestamp for this request is outside of the recvWindow.
+2026-07-02 19:53:45,159 | INFO     | trading_bot | Synced local clock with Binance server (offset=25413ms)
+2026-07-02 19:53:45,159 | INFO     | trading_bot | Initialized Binance Futures Testnet client
+2026-07-02 19:53:45,162 | INFO     | trading_bot | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-02 19:53:45,353 | INFO     | trading_bot | Order response: {'orderId': 18500547690, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJd26e4059d23988c6518c17', 'price': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783002250763}
+2026-07-02 19:54:23,201 | INFO     | trading_bot | Synced local clock with Binance server (offset=25415ms)
+2026-07-02 19:54:23,202 | INFO     | trading_bot | Initialized Binance Futures Testnet client
+2026-07-02 19:54:23,203 | INFO     | trading_bot | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 45000.0, 'timeInForce': 'GTC'}
+2026-07-02 19:54:23,401 | ERROR    | trading_bot | Binance API rejected the order: APIError(code=-4024): Limit price can't be lower than 58628.87.
+2026-07-02 19:54:23,401 | ERROR    | trading_bot | Binance API rejected the order: APIError(code=-4024): Limit price can't be lower than 58628.87.
+2026-07-02 20:12:58,742 | INFO     | trading_bot | Synced local clock with Binance server (offset=25287ms)
+2026-07-02 20:12:58,743 | INFO     | trading_bot | Initialized Binance Futures Testnet client
+2026-07-02 20:12:58,745 | INFO     | trading_bot | Sending order request: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 60000.0, 'timeInForce': 'GTC'}
+2026-07-02 20:12:58,982 | INFO     | trading_bot | Order response: {'orderId': 18503681701, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ86c1c620a0ae3289798a4c', 'price': '60000.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783003404346}
+2026-07-02 20:17:01,779 | INFO     | trading_bot | Synced local clock with Binance server (offset=25324ms)
+2026-07-02 20:17:01,780 | INFO     | trading_bot | Initialized Binance Futures Testnet client
+2026-07-02 20:17:01,781 | INFO     | trading_bot | Sending order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-07-02 20:17:02,109 | INFO     | trading_bot | Order response: {'orderId': 18504367420, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJd933e44f67fed538373d77', 'price': '0.00', 'origQty': '0.0100', 'executedQty': '0.0000', 'cumQty': '0.0000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1783003647540}
